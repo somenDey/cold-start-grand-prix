@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/cars/" />
+  <Folder Name="/cars/csharp/">
+    <Project Path="cars/csharp/CSharpCar.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CSharpCar.Tests/CSharpCar.Tests.csproj" />
+  </Folder>
+</Solution>
